@@ -13,7 +13,7 @@ MapKit, Parse, Facebook Login, Bond, Convenience Kit
 ###Screens
 Map View, Post View (for browsing users), Post Display View (for posting users), Instructions Table View, Ingredients Table View
 ###View/View Controllers/Classes
-MapViewController, PostViewController, PostDisplayViewController, InstructionsTableViewController, IngredientsTableViewController, InstructionsTableViewCell, IngredientsTableViewCell, Post, PhotoTakingHelper, ParseLoginHelper, ErrorHandling
+MapViewController, PostViewController, PostDisplayViewController, InstructionsTableViewController, IngredientsTableViewController, InstructionsTableViewCell, IngredientsTableViewCell, Post, PhotoTakingHelper, ParseLoginHelper, ErrorHandling, ImageView, ContainerView inside PostViewController, ContainerView inside PostDisplayViewController
 ###Data Models
 Users, Post
 ###MVP Milestones
