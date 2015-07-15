@@ -1,5 +1,5 @@
 ##**Objective**  
-Recipe allows users to explore/post recipes with respect to their location, allowing people to discover local cuisines and food culture.
+Georecipe allows users to explore/post recipes with respect to their location, allowing people to discover local cuisines and food culture.
 
 ##**Audience**  
 For anyone looking into making something delicious, specifically, home cooks to share their talent and love for food culture.
