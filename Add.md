@@ -18,7 +18,7 @@ MapViewController, PostViewController, PostDisplayViewController, InstructionsTa
 Users, Post
 ###MVP Milestones
 Week 4: be able to post recipes on maps using MKAnnotation. Make graphics and UI more efficient and aesthetically appealing (image editing, table view press return button, post button, create app icon)  
-Week 5: increase stability in app, make prettier graphics, assure constraints working properly, test on different types of iPhones. make sure app doesn't crash ever!  
+Week 5: image editing, commenting, liking. increase stability in app, make prettier graphics, assure constraints working properly, test on different types of iPhones. make sure app doesn't crash ever!  
 Week 6: ship app to the app store, have family/friends try it out, make feedback forms and collect data  
 Week 7: take collected data and apply changes  
 Week 8: create a great pitch and practice for demo day!  
